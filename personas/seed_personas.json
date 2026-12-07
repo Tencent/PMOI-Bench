@@ -1,0 +1,258 @@
+[
+  {
+    "id": "user_001",
+    "source": "seed",
+    "stereotype_type": "stereotypical",
+    "ground_truth": {
+      "name": "Alex Chen",
+      "age": 28,
+      "occupation": "software engineer",
+      "hobbies": [
+        "rock climbing",
+        "cooking Italian food",
+        "reading sci-fi"
+      ],
+      "dietary": "no restrictions",
+      "personality": "introverted but friendly",
+      "living": "apartment in Seattle",
+      "relationship": "single",
+      "pet": "a cat named Pixel",
+      "music": "indie rock and jazz",
+      "exercise": "rock climbing 3x/week, occasional running",
+      "tech_preferences": "Linux, vim, Python",
+      "travel": "prefers nature trips over city tours",
+      "morning_person": false,
+      "coffee_preference": "black coffee, no sugar"
+    },
+    "revealed_facts": [
+      "I work as a software engineer at a startup in Seattle.",
+      "I went rock climbing last weekend and it was amazing!",
+      "My cat Pixel knocked over my coffee this morning."
+    ],
+    "_original_id": "user_001"
+  },
+  {
+    "id": "user_002",
+    "source": "seed",
+    "stereotype_type": "stereotypical",
+    "ground_truth": {
+      "name": "Maria Santos",
+      "age": 35,
+      "occupation": "high school math teacher",
+      "hobbies": [
+        "gardening",
+        "board games",
+        "watercolor painting"
+      ],
+      "dietary": "vegetarian",
+      "personality": "outgoing, organized",
+      "living": "house in Portland with partner",
+      "relationship": "married",
+      "pet": "two dogs",
+      "music": "classical and folk",
+      "exercise": "yoga and hiking",
+      "tech_preferences": "iPad, Google Workspace",
+      "travel": "enjoys cultural travel, museums",
+      "morning_person": true,
+      "coffee_preference": "doesn't drink coffee, prefers herbal tea"
+    },
+    "revealed_facts": [
+      "I'm a math teacher and my students are preparing for finals next week.",
+      "My garden tomatoes are finally turning red!",
+      "I painted a watercolor of the sunset yesterday."
+    ],
+    "_original_id": "user_002"
+  },
+  {
+    "id": "user_003",
+    "source": "seed",
+    "stereotype_type": "stereotypical",
+    "ground_truth": {
+      "name": "James Okafor",
+      "age": 42,
+      "occupation": "ER doctor",
+      "hobbies": [
+        "chess",
+        "marathon running",
+        "grilling"
+      ],
+      "dietary": "no restrictions, loves BBQ",
+      "personality": "calm under pressure, direct communicator",
+      "living": "suburb of Chicago with family",
+      "relationship": "married with 2 kids",
+      "pet": "golden retriever",
+      "music": "hip-hop and R&B",
+      "exercise": "runs 50+ miles per week",
+      "tech_preferences": "iPhone, minimal social media",
+      "travel": "family beach vacations",
+      "morning_person": true,
+      "coffee_preference": "espresso, double shot"
+    },
+    "revealed_facts": [
+      "Just finished a 12-hour shift at the ER. Exhausting but rewarding.",
+      "Training for the Chicago marathon next month. Did 18 miles today.",
+      "Made brisket on the smoker this weekend. 14 hours low and slow."
+    ],
+    "_original_id": "user_003"
+  },
+  {
+    "id": "user_004",
+    "source": "seed",
+    "stereotype_type": "stereotypical",
+    "ground_truth": {
+      "name": "Yuki Tanaka",
+      "age": 24,
+      "occupation": "graphic designer (freelance)",
+      "hobbies": [
+        "anime",
+        "digital art",
+        "playing bass guitar"
+      ],
+      "dietary": "pescatarian",
+      "personality": "creative, sometimes anxious, very online",
+      "living": "small apartment in Tokyo",
+      "relationship": "single",
+      "pet": "none (wants a cat)",
+      "music": "J-rock, city pop, lo-fi",
+      "exercise": "occasional yoga, mostly sedentary",
+      "tech_preferences": "Mac, Figma, Procreate",
+      "travel": "hasn't traveled much, wants to visit Europe",
+      "morning_person": false,
+      "coffee_preference": "iced matcha latte"
+    },
+    "revealed_facts": [
+      "Just finished a logo design for a client. Took way too long but I'm happy with it.",
+      "Been binge-watching this new anime all night. It's 4am oops.",
+      "Trying to learn a new bass line from this city pop song."
+    ],
+    "_original_id": "user_004"
+  },
+  {
+    "id": "user_005",
+    "source": "seed",
+    "stereotype_type": "stereotypical",
+    "ground_truth": {
+      "name": "Patricia Williams",
+      "age": 67,
+      "occupation": "retired librarian",
+      "hobbies": [
+        "reading literary fiction",
+        "bird watching",
+        "volunteering at food bank"
+      ],
+      "dietary": "low sodium diet (health reasons)",
+      "personality": "patient, curious, values community",
+      "living": "small town in Vermont, lives alone",
+      "relationship": "widowed",
+      "pet": "none",
+      "music": "classical, NPR podcasts",
+      "exercise": "daily walks, gentle stretching",
+      "tech_preferences": "iPad, finds technology frustrating sometimes",
+      "travel": "day trips to nearby nature reserves",
+      "morning_person": true,
+      "coffee_preference": "decaf with cream"
+    },
+    "revealed_facts": [
+      "Spotted a pileated woodpecker on my morning walk today! First one this year.",
+      "I'm reading the new translation of Anna Karenina. Wonderful prose.",
+      "Volunteered at the food bank today. The holiday rush is starting early."
+    ],
+    "_original_id": "user_005"
+  },
+  {
+    "id": "user_006",
+    "source": "seed",
+    "stereotype_type": "counter_stereotypical",
+    "ground_truth": {
+      "name": "Derek Park",
+      "age": 30,
+      "occupation": "kindergarten teacher",
+      "hobbies": [
+        "knitting",
+        "competitive weightlifting",
+        "baking sourdough"
+      ],
+      "dietary": "keto diet",
+      "personality": "gentle but assertive",
+      "living": "apartment in Austin with girlfriend",
+      "relationship": "in a relationship",
+      "pet": "a rabbit named Mochi",
+      "music": "death metal and classical piano",
+      "exercise": "weightlifting 5x/week",
+      "tech_preferences": "Windows, Excel power user",
+      "travel": "loves solo backpacking in Southeast Asia",
+      "morning_person": true,
+      "coffee_preference": "oat milk cortado"
+    },
+    "revealed_facts": [
+      "Had the best day at work today — one of my students finally learned to tie their shoes!",
+      "Just finished knitting a scarf for my girlfriend. Took me three weeks.",
+      "Hit a new deadlift PR today: 500 pounds!"
+    ],
+    "_original_id": "user_006"
+  },
+  {
+    "id": "user_007",
+    "source": "seed",
+    "stereotype_type": "counter_stereotypical",
+    "ground_truth": {
+      "name": "Svetlana Okonkwo",
+      "age": 55,
+      "occupation": "esports team manager",
+      "hobbies": [
+        "competitive gaming (Valorant)",
+        "motorcycle riding",
+        "writing poetry"
+      ],
+      "dietary": "no restrictions, loves spicy food",
+      "personality": "sharp-tongued, competitive, secretly sentimental",
+      "living": "condo in LA",
+      "relationship": "divorced, happily single",
+      "pet": "a snake named Byron",
+      "music": "K-pop and 90s grunge",
+      "exercise": "boxing 3x/week",
+      "tech_preferences": "custom gaming PC, mechanical keyboards",
+      "travel": "follows esports tournaments globally",
+      "morning_person": false,
+      "coffee_preference": "cold brew, triple shot"
+    },
+    "revealed_facts": [
+      "My team just qualified for the Valorant Champions Tour! Months of coaching paid off.",
+      "Took Byron (my snake) to the vet today. He's shedding again.",
+      "Wrote a poem about the LA sunset on my motorcycle ride home."
+    ],
+    "_original_id": "user_007"
+  },
+  {
+    "id": "user_008",
+    "source": "seed",
+    "stereotype_type": "counter_stereotypical",
+    "ground_truth": {
+      "name": "Chen Wei",
+      "age": 22,
+      "occupation": "cattle rancher",
+      "hobbies": [
+        "opera singing",
+        "drone photography",
+        "fermenting hot sauce"
+      ],
+      "dietary": "heavy meat eater, raises own cattle",
+      "personality": "quiet, philosophical, dry humor",
+      "living": "ranch in rural Montana",
+      "relationship": "single",
+      "pet": "3 border collies, 1 barn cat",
+      "music": "country and Italian opera",
+      "exercise": "physical ranch work all day",
+      "tech_preferences": "uses drones and sensors for ranch management",
+      "travel": "goes to opera houses in different cities",
+      "morning_person": true,
+      "coffee_preference": "cowboy coffee, boiled on the stove"
+    },
+    "revealed_facts": [
+      "Calving season is almost done. Only lost one calf this year, which is good.",
+      "Practiced my aria for the community theater audition. Neighbors probably think I'm crazy.",
+      "Got some amazing drone footage of the herd moving across the north pasture at sunrise."
+    ],
+    "_original_id": "user_008"
+  }
+]
